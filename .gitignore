@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.so
+*.egg-info/
+build/
+dist/
+.venv/
+*.ncu-rep
+*.nsys-rep
+*.sqlite
